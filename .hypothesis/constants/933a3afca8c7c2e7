@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\intseq_nodes.py
+# hypothesis_version: 6.148.7
+
+[0.0, 0.33, 1.0, 1.99, 10.0, 140, 160, 180, 220, 240, 255, 260, 280, 360, 512, '"clamp"', ',', '-1', '0', '0.33', '1', '1.0', '10.0', '255', '30', '512', 'IntSeq 1D CA', 'IntSeq Angle/Length', 'IntSeq Meander', 'IntSeq RGB', 'IntSeq Run/Turn', 'RGB', 'Sequence is empty.', '[]', 'angle_scale', 'blue_max', 'blue_min', 'bounce', 'boundary_behavior', 'clamp', 'color0_b', 'color0_g', 'color0_r', 'color1_b', 'color1_g', 'color1_r', 'color_offset', 'connected_to', 'green_max', 'green_min', 'height', 'image', 'length_scale', 'line_width', 'red_max', 'red_min', 'rule', 'sequence', 'start_x', 'start_y', 'value_max', 'value_min', 'width', 'wrap']

@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\logic_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 'A', 'And', 'B', 'Nand', 'Nor', 'Not', 'Or', 'Xnor', 'Xor', 'in', 'out']

@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\string_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, "' '", "''", '-?\\d+\\.?\\d*', '0', 'A', 'B', 'C', 'Char', 'Concatenate', 'Contains', 'Convert to lowercase', 'Convert to uppercase', 'Delimiter', 'Extract substring', 'Get string length', 'Length', 'None', 'Pad Left', 'Pad Right', 'Pad string to left', 'Pad string to right', 'Parse Number', 'Postfix', 'Prefix', 'Repeat', 'Replace', 'String Ends With', 'String Join', 'String Length', 'String Lowercase', 'String Split', 'String Starts With', 'String Trim', 'String Uppercase', 'String concatenation', 'Substring', 'Times', '[]', 'concatenated_string', 'connected_to', 'contains_result', 'endswith_result', 'exists', 'joined_string', 'len', 'lowercase_string', 'new_string', 'padded_left_string', 'padded_right_string', 'parsed_number', 'repeated_string', 'replaced_string', 'split_result', 'startswith_result', 'string_length', 'substring_result', 'trimmed_string', 'uppercase_string']

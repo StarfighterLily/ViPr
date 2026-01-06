@@ -1,0 +1,4 @@
+# file: E:\Storage\Python Scripts\ViPr\type_system\value_types.py
+# hypothesis_version: 6.148.7
+
+[', ', 'Any', 'Bool', 'DictType', 'Error', 'Float', 'Int', 'ListType', 'String', 'TupleType', 'message', 'source_node']

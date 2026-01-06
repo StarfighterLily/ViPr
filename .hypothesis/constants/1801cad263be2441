@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\crypto_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 120, 1024, 4294967295, "''", '16', 'CRC32', 'Compute HMAC-SHA256', 'Compute MD5 hash', 'Compute SHA1 hash', 'Compute SHA256 hash', 'Compute SHA512 hash', 'Generate Salt', 'Generate UUID', 'Generate random UUID', 'Generate random salt', 'HMAC', 'Key', 'Length', 'MD5 Hash', 'Message', 'SHA1 Hash', 'SHA256 Hash', 'SHA512 Hash', 'String', 'checksum', 'connected_to', 'crc32_checksum', 'generated_salt', 'generated_uuid', 'hash', 'hmac', 'hmac_result', 'md5_hash', 'salt', 'sha1_hash', 'sha256_hash', 'sha512_hash', 'utf-8', 'uuid']

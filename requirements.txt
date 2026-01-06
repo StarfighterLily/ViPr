@@ -1,0 +1,30 @@
+# ViPr - Visual Programmer Requirements
+# Core dependencies for running the application
+
+# Graphics and UI
+pygame>=2.5.0
+
+# Numerical computing and arrays
+numpy>=1.24.0
+
+# Scientific computing (for advanced math nodes)
+scipy>=1.10.0
+
+# Image processing
+Pillow>=10.0.0
+
+# Model Context Protocol server
+mcp>=0.1.0
+
+# Configuration file parsing (TOML)
+tomli>=2.0.0; python_version < '3.11'
+
+# HTTP requests (optional - for HTTP nodes)
+requests>=2.31.0
+
+# HTML parsing (optional - for web scraping nodes)
+beautifulsoup4>=4.12.0
+
+# Testing dependencies
+pytest>=7.4.0
+hypothesis>=6.82.0

@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\main.py
+# hypothesis_version: 6.148.7
+
+[100, 120, 150, 180, 200, 250, 255, 350, 600, 'No nodes selected', 'Place Node', 'Save Selection', '__main__', 'accepted_types', 'connection', 'graph_menu', 'name', 'output_types', 'pos', 'rect', 'selected', 'source_node', 'source_socket', 'target_node', 'target_socket', 'value_changed']

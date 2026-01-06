@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\lambda_calculus_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 120, 140, 160, 10000, '"SUCC"', '"f"', '"x"', '"y"', '0', '100', 'ADD', 'Apply', 'Church Arith', 'Church Bool', 'Church ℕ', 'MULT', 'Normal Form', 'PRED', 'SUB', 'SUCC', 'True', 'Variable', '\\b', 'application', 'argument', 'beta_reduced', 'body', 'bool', 'changed', 'church', 'church_bool', 'church_numeral', 'church_op', 'connected_to', 'expression', 'f', 'function', 'lambda', 'lambda_expr', 'max_steps', 'n', 'name', 'normal_form', 'operation', 'reduced', 'steps', 'var_name', 'variable', 'x', 'y', 'β-Reduce', 'λ Abstraction', 'λf.λx.x', 'λm.λn.n PRED m', 'λm.λn.λf.m (n f)', 'λn.λf.λx.f (n f x)', 'λx.λy.x', 'λx.λy.y']

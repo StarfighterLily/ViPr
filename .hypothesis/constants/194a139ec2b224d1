@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\input_nodes.py
+# hypothesis_version: 6.148.7
+
+[0.0, 1.0, 100, 140, 160, 500, 1000, 65535, ',', 'Array', 'Bool', 'Dict', 'Float', 'Integer', 'Matrix', 'Rnd Float', 'Rnd Integer', 'Set', 'String', 'Tuple', '[]', 'out', '{}']

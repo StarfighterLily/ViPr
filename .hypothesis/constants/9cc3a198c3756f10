@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\variable_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 'Error', 'False', 'None', 'Variable', 'connected_to', 'hold', 'in', 'out', 'variable_value']

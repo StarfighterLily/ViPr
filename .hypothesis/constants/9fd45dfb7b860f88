@@ -1,0 +1,4 @@
+# file: E:\Storage\Python Scripts\ViPr\nodes\conversion_nodes.py
+# hypothesis_version: 6.148.7
+
+[0.0, 120, '0', '0.0', 'Any to String', 'Bool to String', 'Float to Int', 'Float to String', 'Int to Float', 'Int to String', 'None', 'String to Float', 'String to Int', 'result', 'value']

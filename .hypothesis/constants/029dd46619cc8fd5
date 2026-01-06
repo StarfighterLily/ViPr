@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\memory_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 120, 140, '""', 'Accumulator', 'Cache', 'Cache Size', 'Count', 'Counter', 'Debounce', 'Decrement', 'Dequeue', 'Enqueue', 'False', 'History', 'History Size', 'Increment', 'Is Empty', 'Is Stable', 'Item', 'Key', 'None', 'Pop', 'Push', 'Queue', 'Queue FIFO operation', 'Queue Size', 'Reset', 'Reset Value', 'Retrieve', 'Retrieved', 'Stable Value', 'Stack', 'Stack LIFO operation', 'Stack Size', 'Store', 'Sum', 'True', 'Value', 'accumulator_sum', 'cache_dict', 'counter_count', 'debounce_state', 'history_buffer', 'queue_instance', 'stack_instance', '{}']

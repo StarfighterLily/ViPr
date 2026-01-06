@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\conditional_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 120, 140, 150, 160, '!=', "'=='", '0', '<', '<=', '==', '>', '>=', 'A', 'B', 'Case 0', 'Case 1', 'Case 2', 'Compare', 'Condition', 'Conditional gate', 'Default', 'Equal', 'Equality check', 'False', 'Gate', 'Generic comparison', 'Greater Or Equal', 'Greater Than', 'Greater than check', 'If', 'Index', 'Less Or Equal', 'Less Than', 'Less than check', 'None', 'Not Equal', 'Not equal comparison', 'Op', 'Switch', 'True', 'Value', 'compare_result', 'conditional_result', 'connected_to', 'equal_check', 'gate_result', 'greater_equal_result', 'greater_than_check', 'less_equal_result', 'less_than_check', 'not_equal_result', 'out', 'switch_result']

@@ -1,0 +1,4 @@
+# file: E:\Storage\Python Scripts\ViPr\nodes\arithmetic_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 130, 'A', 'Absolute Value', 'Add', 'B', 'Division by zero', 'Exponent', 'Full Divide', 'Int Divide', 'Mod Divide', 'Multiply', 'Subtract', 'difference', 'out', 'product', 'quotient', 'remainder', 'sum']

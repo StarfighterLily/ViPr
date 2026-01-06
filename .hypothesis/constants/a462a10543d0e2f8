@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\cellular_automata_nodes.py
+# hypothesis_version: 6.148.7
+
+[0.3, 100, 140, 150, 255, 1000, '"2,3"', '"3"', '"·"', '"█"', ',', '0.3', '1D Automaton', '2,3', '3', '30', '32', 'CA Steps', 'CA Visualize', 'Game of Life', 'Random Grid', 'Totalistic CA', 'alive_char', 'birth_rule', 'ca_1d_next', 'ca_history', 'ca_visual', 'connected_to', 'dead_char', 'density', 'final_grid', 'generator', 'gol_next_gen', 'grid', 'height', 'history', 'next_gen', 'next_state', 'random_grid', 'rule_num', 'state', 'steps', 'survival_rule', 'totalistic_next', 'visual', 'width', '·', '█']

@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\neural_network_nodes.py
+# hypothesis_version: 6.148.7
+
+[-0.5, 0.0, 0.5, 1.0, 2.0, 6.0, -500, 100, 120, 140, 150, 160, 500, "'random'", "'sigmoid'", '0.0', '1', 'Activation', 'Bias Init', 'MLP Forward', 'MLP Layer', 'None', 'Perceptron', 'Weight Init', '[]', 'activated_values', 'activation', 'activations', 'bias', 'biases', 'connected_to', 'he', 'init_value', 'initialization', 'inputs', 'layer_biases', 'layer_outputs', 'layer_weights', 'linear', 'mlp_layer_output', 'mlp_output', 'num_inputs', 'num_neurons', 'output', 'outputs', 'perceptron_output', 'random', 'relu', 'seed', 'sigmoid', 'size', 'tanh', 'weighted_sum', 'weights', 'xavier', 'z_values']

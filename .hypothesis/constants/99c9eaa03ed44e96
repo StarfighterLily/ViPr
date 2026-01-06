@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\output_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 'Console', 'Display', 'Display output', 'Error', 'File Out', 'None', 'Preview', 'Print to console', 'connected_to', 'in', 'out', 'output.txt', 'w']

@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\digital_logic_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 120, 130, 140, 160, 180, '1', '10', 'A', 'Adder 4-bit', 'B', 'Carry', 'CarryIn', 'CarryOut', 'Clock', 'Clock Divider', 'Count', 'Counter 4-bit', 'Counter Mod-N', 'D', 'D Flip-Flop', 'D Latch', 'Decoder 2-to-4', 'Decoder 3-to-8', 'DividedClock', 'DivisorPower', 'Enable', 'False', 'Full Adder', 'Half Adder', 'In0', 'In1', 'In2', 'In3', 'J', 'JK Flip-Flop', 'K', 'Load', 'LoadValue', 'Modulus', 'Mux 2-to-1', 'Mux 4-to-1', 'Out', 'Out0', 'Output', 'Overflow', 'ParallelData', 'ParallelLoad', 'Priority Encoder', 'Q', 'Q0', 'Q1', 'Q2', 'Q3', 'Q_bar', 'R', 'Reset', 'S', 'SR Latch', 'Sel0', 'Sel1', 'Sel2', 'Select', 'SerialIn', 'SerialOut', 'Shift Register 4-bit', 'Shift Register 8-bit', 'ShiftEnable', 'ShiftLeft', 'Sum', 'Sum0', 'T', 'T Flip-Flop', 'Valid', '[]', 'connected_to']

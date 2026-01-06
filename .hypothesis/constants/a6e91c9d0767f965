@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\base.py
+# hypothesis_version: 6.148.7
+
+[138, 147, 191, 200, 226, 255, 'Node', 'accepted_types', 'connection', 'name', 'output_types', 'pos', 'rect', 'selected', 'source_node', 'source_socket', 'target_node', 'target_socket']

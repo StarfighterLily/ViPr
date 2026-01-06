@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\computing_nodes.py
+# hypothesis_version: 6.148.7
+
+[120, 'False', 'Q', 'Reset', 'SR Latch', 'SR Latch operation', 'Set', 'connected_to', 'sr_latch_q', '¬Q']

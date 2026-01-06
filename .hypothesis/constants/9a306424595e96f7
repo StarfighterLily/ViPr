@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\serialization_nodes.py
+# hypothesis_version: 6.148.7
+
+[b'\x00\x00', b'\x80\x04\x00\x00', 100, 110, 180, 200, 210, 220, 240, 255, 260, 280, '""', '"{}"', 'Dill Dump', 'Dill Load', 'Format/Serialization', 'MessagePack Pack', 'MessagePack Unpack', 'None', 'Pickle Dump', 'Pickle Load', 'SerializeToString', 'TOML Dump', 'TOML Load', 'YAML Dump', 'YAML Load', 'b""', 'bytes', 'connected_to', 'data', 'message_obj', 'record', 'schema_json', 'toml', 'yaml', '{}']

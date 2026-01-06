@@ -1,0 +1,4 @@
+# file: E:\Storage\Python Scripts\ViPr\nodes\output_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 'Display', 'None', 'Preview', 'connection', 'in', 'name', 'out', 'source_node', 'source_socket']

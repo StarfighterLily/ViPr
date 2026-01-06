@@ -1,0 +1,4 @@
+# file: E:\Storage\Python Scripts\ViPr\nodes\input_nodes.py
+# hypothesis_version: 6.148.7
+
+[0.0, 1.0, 100, 500, 1000, 65535, ',', 'Array', 'Float', 'Integer', 'Rnd Float', 'Rnd Integer', 'String', 'out']

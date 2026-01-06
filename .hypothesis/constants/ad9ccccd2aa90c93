@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\string_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, "''", 'A', 'B', 'C', 'Concatenate', 'Contains', 'Delimiter', 'Postfix', 'Prefix', 'Replace', 'String Ends With', 'String Join', 'String Length', 'String Lowercase', 'String Split', 'String Starts With', 'String Trim', 'String Uppercase', 'Substring', 'connected_to', 'exists', 'new_string']

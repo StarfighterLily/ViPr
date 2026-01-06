@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\advanced_math_nodes.py
+# hypothesis_version: 6.148.7
+
+[0.0, 1.0, -500, 100, 170, 500, '0', '1', 'A', 'Acosh', 'Asinh', 'Atan2', 'Atanh', 'B', 'Calculate factorial', 'Combination', 'Cosh', 'Erf', 'Erfc', 'Factorial', 'GCD', 'LCM', 'N', 'Permutation', 'R', 'Sigmoid', 'Sign', 'Sinh', 'Step', 'Tanh', 'X', 'Y', 'acosh', 'acosh_result', 'angle', 'asinh', 'asinh_result', 'atan2_result', 'atanh', 'atanh_result', 'combination_result', 'cosh', 'cosh_result', 'erf', 'erf_result', 'erfc', 'erfc_result', 'factorial_result', 'gcd', 'gcd_result', 'lcm', 'lcm_result', 'nCr', 'nPr', 'permutation_result', 'result', 'sigmoid', 'sigmoid_result', 'sign', 'sign_result', 'sinh', 'sinh_result', 'step', 'step_result', 'tanh', 'tanh_result']

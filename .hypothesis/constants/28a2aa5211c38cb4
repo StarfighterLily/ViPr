@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\turing_machine_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 120, 180, 200, 1000, 10000, 100000, '""', '"0"', '"q0"', '"{}"', '0', '1', '1000', 'Binary Increment', 'Invalid transitions', 'L', 'Palindrome Checker', 'R', 'S', 'Turing Machine', '["q_accept"]', '[]', '_', 'accept_states', 'accepted', 'binary', 'connected_to', 'head_pos', 'initial_state', 'input', 'is_palindrome', 'left_pos', 'left_sym', 'match', 'max_steps', 'move', 'next', 'overflow', 'palindrome_check', 'q0', 'q_accept', 'result', 'right_pos', 'right_sym', 'state', 'step', 'steps', 'symbol', 'tape', 'trace', 'transitions', 'turing_result', 'write', '{}']

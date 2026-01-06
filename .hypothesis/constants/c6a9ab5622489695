@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\datetime_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 110, 120, 2000, 3600, 86400, '%A', '%H:%M:%S', '%Y-%m-%d', '%Y-%m-%d %H:%M:%S', '%a', '0', '1', '2000', 'Current DateTime', 'Date Add', 'Date Create', 'Date Difference', 'Date Extract', 'Date Format', 'Date Parse', 'Date input error', 'Day of Week', 'Input error', 'Missing date input', 'Missing input(s)', 'TZ Convert', 'Time Create', 'Unix Timestamp', 'abbr', 'connected_to', 'converted', 'date', 'date1', 'date2', 'datetime', 'day', 'days', 'format', 'formatted', 'from_tz', 'hour', 'hours', 'minute', 'minutes', 'month', 'name', 'number', 'result', 'second', 'seconds', 'string', 'time', 'timestamp', 'to_tz', 'year']

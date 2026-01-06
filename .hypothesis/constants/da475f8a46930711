@@ -1,0 +1,4 @@
+# file: E:\Storage\Python Scripts\ViPr\nodes\base.py
+# hypothesis_version: 6.148.7
+
+['Node', 'connection', 'name', 'pos', 'rect', 'target_node', 'target_socket']

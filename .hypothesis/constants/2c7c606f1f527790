@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\conditional_nodes.py
+# hypothesis_version: 6.148.7
+
+[120, 140, 150, 160, 'A', 'B', 'Condition', 'Equal', 'False', 'Greater Or Equal', 'Greater Than', 'If', 'Less Or Equal', 'Less Than', 'Not Equal', 'True', 'out']

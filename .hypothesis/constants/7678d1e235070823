@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\execution\code_generator.py
+# hypothesis_version: 6.148.7
+
+['    """', '    Args:', '    Returns:', '    pass', ', ', 'calculations', 'connected_to', 'from_node', 'generated_function', 'import re', 'inputs', 'outputs', 'to_node', 'to_socket']

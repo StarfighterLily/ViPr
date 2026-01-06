@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\transmission_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 120, 200, 255, 500, 'A', 'None', 'Receive', 'Send', 'connected_to', 'transmitted', 'value', '|']

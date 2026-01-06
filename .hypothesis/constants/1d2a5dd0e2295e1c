@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\audio_nodes.py
+# hypothesis_version: 6.148.7
+
+[-1.0, 0.0, 0.3, 0.5, 1.0, 128.0, 440.0, 32768.0, 2147483648.0, 100, 130, 140, 150, 160, 170, 180, 32767, 44100, '""', '"output.wav"', '0.0', '0.3', '0.5', '1.0', '440.0', '44100', 'Audio Info', 'Audio Slice', 'Audio Volume', 'Echo Effect', 'Frequency Spectrum', 'Generate Sawtooth', 'Generate Sine', 'Generate Square', 'Load WAV', 'Mix Audio', 'None', 'Normalize Audio', 'Save WAV', 'amplitude', 'audio', 'audio1', 'audio2', 'channels', 'connected_to', 'decay', 'delay_time', 'duration', 'end_time', 'file_path', 'frequencies', 'frequency', 'gain', 'magnitudes', 'message', 'num_samples', 'output.wav', 'ratio', 'rb', 'sample_rate', 'samples', 'start_time', 'success', 'target_peak', 'wb']

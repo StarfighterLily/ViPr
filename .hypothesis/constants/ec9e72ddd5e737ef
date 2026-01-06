@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\arithmetic_nodes.py
+# hypothesis_version: 6.148.7
+
+[0.0, 100, 130, '0', '1', 'A', 'Absolute Value', 'Add', 'Arccosine', 'Arcsine', 'Arctangent', 'B', 'Ceiling', 'Clamp', 'Cosine', 'Cubert', 'Decimals', 'Division by zero', 'Exponent', 'Factor', 'Floor', 'Fpart', 'Full Divide', 'Int Divide', 'Ipart', 'Lerp', 'Logarithm', 'Max', 'Min', 'Mod Divide', 'Multiply', 'Negate', 'Powers of Ten', 'Powers of Two', 'Rescale', 'Round', 'Sine', 'Sqrt', 'Subtract', 'Tangent', 'arccosine_value', 'arcsine_value', 'arctangent_value', 'clamped_value', 'connected_to', 'cosine_value', 'cube_root', 'difference', 'floor_value', 'fractional_part', 'integer_part', 'lerp_value', 'logarithm_value', 'max', 'min', 'negated_value', 'out', 'pow10_value', 'pow2_value', 'product', 'quotient', 'remainder', 'rescaled_value', 'rounded_value', 'sine_value', 'square_root', 'sum', 'tangent_value']

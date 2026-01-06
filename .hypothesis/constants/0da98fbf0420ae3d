@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\esoteric_nodes.py
+# hypothesis_version: 6.148.7
+
+[0.5, 100, 160, 180, 255, 256, 30000, 1000000, '\x00', '""', '+', '+-', ',', '-', '-+', '.', '0', '<', '<-]>', '<>', '>', '><', '><+-.,[]', 'BF Hello World', 'BF Optimize', 'BF Validate', 'Number to BF', 'String to BF', 'Unmatched [ bracket', 'Unmatched ] bracket', '[', '[>', '[]', ']', 'bf_hello_world', 'bf_num_code', 'bf_optimized', 'bf_output', 'bf_string_code', 'bf_valid', 'code', 'connected_to', 'error', 'input', 'number', 'optimized', 'output', 'string', 'tape', 'valid']

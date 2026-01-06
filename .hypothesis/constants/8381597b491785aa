@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\ui\code_view_popup.py
+# hypothesis_version: 6.148.7
+
+[100, 150, 200, 500, 600, ' (unconnected)', '(No code generated)', '-', '...', 'Any', 'Generated Code:', 'Inputs:', 'Outputs:', 'Scroll to see more', 'accepted_types', 'connected_to', 'get_code_comment', 'name', 'output_types', 'source_node', 'source_socket', 'target_node', 'target_socket']

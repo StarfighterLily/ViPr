@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\conversion_nodes.py
+# hypothesis_version: 6.148.7
+
+[0.0, 1.0, 120, '-', '0', '0.0', '1', 'Any to Bool', 'Any to String', 'Base Convert', 'Bool to String', 'False', 'Float to Int', 'Float to String', 'Int to Float', 'Int to String', 'IsType', 'None', 'String to Float', 'String to Int', 'True', 'base', 'f', 'false', 'n', 'no', 'off', 'on', 'result', 't', 'true', 'value', 'y', 'yes']

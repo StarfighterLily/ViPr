@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\input_nodes.py
+# hypothesis_version: 6.148.7
+
+[0.0, 0.01, 1.0, 100, 130, 140, 150, 160, 180, 200, 500, 1000, 65535, '%Y-%m-%d %H:%M:%S', '*.*', '*.json', '*.py', '*.txt', ',', '-', '-topmost', '.', '...', '1', 'All files', 'Array', 'Bool', 'Browse...', 'Comment', 'Dict', 'Dictionary literal', 'Filename Input', 'Float', 'Image files', 'Integer', 'JSON files', 'Matrix', 'Python files', 'Rnd Boolean', 'Rnd Float', 'Rnd Integer', 'Select a file', 'Set', 'Set literal', 'Slider Float', 'Slider Integer', 'String', 'Text files', 'Timestamp', 'Tuple', 'Tuple literal', 'Value', '[]', '[^a-zA-Z0-9_]', '\\', '\\\\', '_', '_slider', 'any', 'bool', 'editing_title', 'element_type', 'empty_string', 'float', 'int', 'max', 'min', 'neg_', 'out', 'path', 'step', 'str', 'str_', 'string', 'true', 'yes', '{}']

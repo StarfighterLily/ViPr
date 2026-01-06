@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\logic_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 'A', 'And', 'B', 'False', 'Logical OR operation', 'Nand', 'Nor', 'Not', 'Or', 'Xnor', 'Xor', 'and', 'and_result', 'connected_to', 'in', 'nand_result', 'nor_result', 'not_result', 'or', 'or_result', 'out', 'xnor_result', 'xor_result']

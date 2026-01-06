@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\flow_control_nodes.py
+# hypothesis_version: 6.148.7
+
+[0.0, 0.5, 100, 120, 1000, ' + ', '!=', "'>'", "'double'", "'sum'", ', ', '0', '1', '100', '<', '<=', '==', '>', '>=', 'Debounce', 'Filter', 'ForEach', 'ForEach iteration', 'Map', 'Merge', 'None', 'Reduce', 'Repeat', 'Throttle', 'Zip', '[]', 'abs', 'add', 'array', 'array_1', 'array_2', 'array_3', 'array_4', 'concat', 'condition', 'connected_to', 'connection', 'contains', 'count', 'debounced_value', 'double', 'endswith', 'falsy', 'filtered_array', 'foreach_iteration', 'greater', 'increment', 'index', 'initial', 'initial_value', 'interval', 'iterations', 'lower', 'mapped_array', 'max', 'merged', 'merged_array', 'min', 'multiply', 'negate', 'operation', 'output', 'parameter', 'product', 'reduced_value', 'repeated_result', 'result', 'sqrt', 'square', 'startswith', 'step', 'sum', 'threshold', 'throttled_value', 'truthy', 'upper', 'value', 'zipped_array']

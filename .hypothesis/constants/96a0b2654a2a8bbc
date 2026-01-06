@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\constant_nodes.py
+# hypothesis_version: 6.148.7
+
+[0.5772156649015329, 1.202056903159594, 1.4142135623730951, 1.618033988749895, 2.718281828459045, 3.141592653589793, 4.66920160910299, 100, 1000, "Apery's Constant", 'E', 'Feigenbaum Constant', 'Fibonacci Sequence', 'Golden Ratio', 'Pi', 'Primes Sequence', "Pythagoras' Constant", 'out']

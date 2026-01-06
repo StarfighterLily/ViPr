@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\registry.py
+# hypothesis_version: 6.148.7
+
+[0.0, 'Absolute Value', 'Add', 'And', 'Any to String', 'Array', 'Bool to String', 'Concatenate', 'Display', 'Equal', 'Exponent', 'Float', 'Float to Int', 'Float to String', 'Full Divide', 'Greater Than', 'If', 'Int Divide', 'Int to Float', 'Int to String', 'Integer', 'Less Than', 'Mod Divide', 'Multiply', 'Not', 'Or', 'Preview', 'Random Integer', 'RndFloat', 'String', 'String to Float', 'String to Int', 'Subtract', 'Xor']

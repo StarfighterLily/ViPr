@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\scheduling_nodes.py
+# hypothesis_version: 6.148.7
+
+[0.0, 0.5, 1.0, 10.0, 60.0, 100, 120, 130, 140, '"* * * * *"', '*', '* * * * *', ',', '-', '/', '0', '0.5', '1.0', '10', '10.0', '60.0', 'Countdown Timer', 'Cron Schedule', 'Debouncer', 'None', 'Periodic Trigger', 'Rate Limiter', 'Throttler', 'Timeout Watchdog', 'True', 'activity', 'allowed', 'connected_to', 'count', 'current_time', 'delay', 'done', 'duration', 'elapsed', 'enabled', 'import time\n\n', 'input', 'interval', 'max_count', 'next_run', 'next_trigger', 'output', 'progress', 'remaining', 'reset', 'reset_time', 'schedule', 'should_run', 'stable', 'time.time()', 'time_remaining', 'timed_out', 'timeout', 'trigger', 'triggered', 'updated', 'window_seconds']

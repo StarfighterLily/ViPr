@@ -1,0 +1,94 @@
+{
+  "version": "1.0",
+  "nodes": [
+    {
+      "type": "DelayNode",
+      "x": 200,
+      "y": 200,
+      "width": 60,
+      "height": 80,
+      "title": "Delay",
+      "properties": {}
+    },
+    {
+      "type": "AddNode",
+      "x": 500,
+      "y": 200,
+      "width": 40,
+      "height": 50,
+      "title": "Add",
+      "properties": {}
+    },
+    {
+      "type": "DisplayNode",
+      "x": 800,
+      "y": 200,
+      "width": 80,
+      "height": 60,
+      "title": "Display",
+      "properties": {}
+    },
+    {
+      "type": "CoalesceNode",
+      "x": 350,
+      "y": 200,
+      "width": 90,
+      "height": 100,
+      "title": "Coalesce",
+      "properties": {}
+    },
+    {
+      "type": "PiNode",
+      "x": 500,
+      "y": 50,
+      "width": 30,
+      "height": 60,
+      "title": "Const \u03c0",
+      "properties": {
+        "value": 3.141592653589793
+      }
+    }
+  ],
+  "connections": [
+    {
+      "source_node_idx": 1,
+      "source_socket_name": "sum",
+      "target_node_idx": 0,
+      "target_socket_name": "in"
+    },
+    {
+      "source_node_idx": 1,
+      "source_socket_name": "sum",
+      "target_node_idx": 2,
+      "target_socket_name": "in"
+    },
+    {
+      "source_node_idx": 0,
+      "source_socket_name": "out",
+      "target_node_idx": 3,
+      "target_socket_name": "value1"
+    },
+    {
+      "source_node_idx": 3,
+      "source_socket_name": "result",
+      "target_node_idx": 1,
+      "target_socket_name": "B"
+    },
+    {
+      "source_node_idx": 4,
+      "source_socket_name": "out",
+      "target_node_idx": 3,
+      "target_socket_name": "default"
+    },
+    {
+      "source_node_idx": 4,
+      "source_socket_name": "out",
+      "target_node_idx": 1,
+      "target_socket_name": "A"
+    }
+  ],
+  "metadata": {
+    "node_count": 5,
+    "connection_count": 6
+  }
+}

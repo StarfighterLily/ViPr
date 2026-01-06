@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\subgraph_node.py
+# hypothesis_version: 6.148.7
+
+[120, '--- Load Graph ---', '.json', 'GraphSerializer', 'SubGraph', 'SubGraphNode', 'View Internal Graph', '_', 'connection', 'display_value', 'input_sockets', 'name', 'node', 'out', 'output_sockets', 'output_types', 'position', 'rect', 'socket_name', 'source_node', 'source_socket', 'subgraph', 'type', 'value', 'values', 'x', 'y']

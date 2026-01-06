@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\execution\serialization.py
+# hypothesis_version: 6.148.7
+
+['.', '.json', '1.0', 'Node', 'connection_count', 'connections', 'graph_path', 'graphs', 'height', 'metadata', 'name', 'node_count', 'nodes', 'properties', 'r', 'source_node', 'source_node_idx', 'source_socket', 'source_socket_name', 'target_node', 'target_node_idx', 'target_socket', 'target_socket_name', 'title', 'type', 'value', 'version', 'w', 'width', 'x', 'y']

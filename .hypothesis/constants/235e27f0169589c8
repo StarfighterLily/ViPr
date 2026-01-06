@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\main.py
+# hypothesis_version: 6.148.7
+
+[0.1, 0.2, 0.5, 0.6, 1.0, 3.0, 100, 120, 180, 200, 255, 520, 600, 620, 700, 1000, '...', 'Export to Python', 'Input', 'No nodes selected', 'No nodes to export', 'None', 'Output', 'Save Selection', 'Unavailable', '__main__', 'accepted_types', 'button', 'button_rect', 'connection', 'from_node', 'from_socket', 'graph_menu', 'inf', 'is_input', 'is_reverse', 'key', 'name', 'node', 'output_types', 'pos', 'rect', 'selected', 'show_graph_view', 'socket', 'source_node', 'source_socket', 'target_node', 'target_pos', 'target_socket', 'to_node', 'to_socket', 'type', 'value_changed', 'w']

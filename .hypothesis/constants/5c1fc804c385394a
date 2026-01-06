@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\random_nodes.py
+# hypothesis_version: 6.148.7
+
+[1.0, 100, 120, 140, 160, '0', '1', 'Beta Distribution', 'Exponential', 'Input must be array', 'Poisson', 'Random Normal', 'Random Seed', 'Random Uniform', 'Sample Array', 'Shuffle Array', 'Weighted Choice', '[]', 'alpha', 'array', 'beta', 'choice', 'choices', 'connected_to', 'k', 'lambda', 'max', 'mean', 'min', 'out', 'sample', 'seed', 'shuffled', 'std_dev', 'value', 'weights']

@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\encoding_nodes.py
+# hypothesis_version: 6.148.7
+
+[120, "''", "'utf-8'", 'Bytes to String', 'Compress', 'Decompress', 'Decompress gzip data', 'Decompress zlib data', 'Gzip Compress', 'Gzip Decompress', 'Hex Decode', 'Hex Encode', 'String to Bytes', 'XML Parse', 'XML Stringify', 'ascii', 'attributes', "b''", 'bytes', 'children', 'compressed', 'compressed_data', 'connected_to', 'data', 'decoded_string', 'decompressed_data', 'dict', 'encoded_bytes', 'encoding', 'gzip_compressed', 'gzip_decompressed', 'hex', 'hex_decoded', 'hex_encoded', 'rb', 'root', 'string', 'tag', 'text', 'unicode', 'utf-8', 'wb', 'xml', 'xml_parsed', 'xml_string', '{}']

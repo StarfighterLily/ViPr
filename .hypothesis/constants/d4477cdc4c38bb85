@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\delay_node.py
+# hypothesis_version: 6.148.7
+
+[100, 'Delay', 'in', 'out']

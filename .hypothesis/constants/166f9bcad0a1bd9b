@@ -1,0 +1,4 @@
+# file: E:\Storage\Python Scripts\ViPr\nodes\registry.py
+# hypothesis_version: 6.148.7
+
+[0.0, 'Absolute Value', 'Add', 'And', 'Array', 'Concatenate', 'Display', 'Exponent', 'Float', 'Full Divide', 'Int Divide', 'Integer', 'Mod Divide', 'Multiply', 'Not', 'Or', 'Preview', 'Random Integer', 'RndFloat', 'String', 'Subtract', 'Xor']

@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\subgraph_node.py
+# hypothesis_version: 6.148.7
+
+[120, '.json', 'SubGraph', 'SubGraphNode', 'name', 'position', 'subgraph', 'type', 'value', 'values', 'x', 'y']

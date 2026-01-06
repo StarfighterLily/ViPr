@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\input_device_nodes.py
+# hypothesis_version: 6.148.7
+
+[0.0, 0.5, 100, 120, 140, 160, 'Gamepad Input', 'Key Press', 'Keyboard Listener', 'Keyboard State', 'Mouse Click', 'Mouse Movement', 'Mouse Position', 'Mouse State', 'Scroll Wheel', 'any_button', 'button', 'buttons', 'clicked', 'connected', 'delta_magnitude', 'delta_x', 'delta_y', 'gamepad_id', 'is_pressed', 'just_pressed', 'key', 'key_code', 'key_count', 'key_name', 'keys', 'left', 'left_button', 'left_stick', 'left_trigger', 'middle', 'middle_button', 'pos', 'position', 'pressed', 'released', 'right', 'right_button', 'right_stick', 'right_trigger', 'scroll_amount', 'scroll_direction', 'scrolled', 'space', 'state_dict', 'x', 'y']

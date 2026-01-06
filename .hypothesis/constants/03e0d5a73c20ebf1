@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\data_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 220, 260, 280, 300, "''", "'True'", '.', '.[', 'Deduplicate', 'JSON Path', 'None', 'Remove Nulls', 'Schema Validate', 'Select Fields', 'True', 'Where Filter', '[', '[]', ']', '__builtins__', 'connected_to', 'data', 'fields', 'is_valid', 'items', 'json', 'path', 'predicate', 'required', 'result', 'row', 'rows', 'value', '{}']

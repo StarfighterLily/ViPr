@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\image_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 110, 128, 150, 170, 180, 190, 255, 256, 'Array To Image', 'Edges detected', 'FLIP_LEFT_RIGHT', 'FLIP_TOP_BOTTOM', 'Image Blur', 'Image Convert', 'Image Crop', 'Image Display', 'Image Edges', 'Image Flip', 'Image Load', 'Image Preview', 'Image Resize', 'Image Rotate', 'Image Size', 'Image To Array', 'Image To Matrix', 'Image error', 'Image path is empty.', 'Invalid image', 'L', 'Matrix To Image', 'No array', 'No image', 'No matrix', 'Pillow missing', 'RGB', 'RGBA', 'Resampling', 'angle', 'array', 'connection', 'direction', 'h', 'height', 'horizontal', 'image', 'left_right', 'matrix', 'message', 'mode', 'path', 'pixels', 'radius', 'size', 'source_node', 'top_bottom', 'v', 'vertical', 'width', 'x', 'y']

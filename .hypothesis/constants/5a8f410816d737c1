@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\data_visualization_nodes.py
+# hypothesis_version: 6.148.7
+
+[0.1, 0.5, 110, 113, 120, 128, 130, 131, 140, 150, 170, 192, 197, 208, 255, 300, 400, '"Bar Chart"', '"Line Chart"', '"Scatter Plot"', '"viridis"', '10', '300', '400', 'Bar Chart', 'Empty data array', 'Empty matrix', 'Heatmap Renderer', 'Histogram', 'Invalid x,y data', 'Line Chart', 'RGB', 'Scatter Plot', 'Sparklines', 'bin_counts', 'bin_edges', 'bins', 'black', 'blue', 'colormap', 'connection', 'data', 'error', 'grayscale', 'green', 'height', 'hot', 'image', 'load_default', 'matrix', 'red', 'sparkline', 'steelblue', 'title', 'viridis', 'white', 'width', 'x_data', 'y_data', '▁', '▂', '▃', '▄', '▅', '▆', '▇', '█']

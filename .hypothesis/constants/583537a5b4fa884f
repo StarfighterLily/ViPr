@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\file_io_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 120, 'CSV Read', 'CSV Write', 'Copied', 'Copy File', 'Create Directory', 'Created', 'Delete File', 'Deleted', 'Directory List', 'Error', 'Error: Dir not found', 'Error: Not found', 'False', 'File Exists', 'File Read', 'File Size', 'Invalid CSV string', 'Invalid JSON string', 'Invalid filepath', 'Invalid input', 'JSON Parse', 'JSON Stringify', 'None', 'Not found', 'Parse error', 'Parsed', 'Rename File', 'Renamed', 'Stringified', 'Written', 'content', 'csv_str', 'destination', 'dirpath', 'exists', 'filepath', 'files', 'json_str', 'message', 'new_path', 'object', 'old_path', 'r', 'records', 'size', 'source', 'success', 'utf-8']

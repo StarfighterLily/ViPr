@@ -1,0 +1,4 @@
+# file: E:\Storage\Python Scripts\ViPr\nodes\string_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 'A', 'B', 'Concatenate', 'new_string']

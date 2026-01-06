@@ -1,0 +1,4 @@
+# file: E:\Storage\Python Scripts\ViPr\nodes\logic_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, 'A', 'And', 'B', 'Not', 'Or', 'Xor', 'connection', 'in', 'name', 'out', 'source_node', 'source_socket']

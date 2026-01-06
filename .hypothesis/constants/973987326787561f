@@ -1,0 +1,4 @@
+# file: C:\Code\ViPr\nodes\regex_nodes.py
+# hypothesis_version: 6.148.7
+
+[100, "''", '0', 'Group', 'Pattern', 'Regex Count', 'Regex Extract', 'Regex Find All', 'Regex Match', 'Regex Replace', 'Regex Search', 'Regex Split', 'Regex Validate', 'Replacement', 'String', 'connected_to', 'count', 'extracted', 'found', 'matches', 'parts', 'regex_count', 'regex_extracted', 'regex_is_valid', 'regex_match_result', 'regex_matches', 'regex_replaced', 'regex_search_result', 'regex_split_parts', 'result', 'valid']

@@ -1,0 +1,4 @@
+# file: c:\Code\ViPr\nodes\telnet_nodes.py
+# hypothesis_version: 6.148.7
+
+[5.0, 100, 160, 180, 4096, 65536, "''", "'localhost'", '23', '5.0', 'Connected', 'Disconnected', 'Line read', 'Not connected', 'Read timeout', 'Receive timeout', 'Send timeout', 'Telnet Close All', 'Telnet Connect', 'Telnet Disconnect', 'Telnet Flush Buffer', 'Telnet Is Connected', 'Telnet Parse Output', 'Telnet Read Line', 'Telnet Receive', 'Telnet Send', 'Telnet Send/Receive', 'TelnetConnection', 'True', 'buffer_content', 'closed_count', 'command', 'connected', 'connected_to', 'connection_id', 'connection_ids', 'count', 'data', 'host', 'ignore', 'line', 'lines', 'localhost', 'message', 'parsed', 'port', 'raw_output', 'response', 'size', 'strip_ansi', 'success', 'telnet_buffer', 'telnet_closed_count', 'telnet_conn_id', 'telnet_connected', 'telnet_connections', 'telnet_data', 'telnet_line', 'telnet_parsed', 'telnet_response', 'telnet_send_result', 'timeout', 'utf-8']

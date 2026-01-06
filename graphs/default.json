@@ -1,0 +1,69 @@
+{
+  "version": "1.0",
+  "nodes": [
+    {
+      "type": "IntegerNode",
+      "x": 439,
+      "y": 156,
+      "width": 80,
+      "height": 62,
+      "title": "Integer",
+      "properties": {
+        "value": 5
+      }
+    },
+    {
+      "type": "IntegerNode",
+      "x": 441,
+      "y": 252,
+      "width": 80,
+      "height": 62,
+      "title": "Integer",
+      "properties": {
+        "value": 10
+      }
+    },
+    {
+      "type": "AddNode",
+      "x": 602,
+      "y": 201,
+      "width": 40,
+      "height": 50,
+      "title": "Add",
+      "properties": {}
+    },
+    {
+      "type": "DisplayNode",
+      "x": 713,
+      "y": 198,
+      "width": 80,
+      "height": 62,
+      "title": "Display",
+      "properties": {}
+    }
+  ],
+  "connections": [
+    {
+      "source_node_idx": 0,
+      "source_socket_name": "out",
+      "target_node_idx": 2,
+      "target_socket_name": "A"
+    },
+    {
+      "source_node_idx": 1,
+      "source_socket_name": "out",
+      "target_node_idx": 2,
+      "target_socket_name": "B"
+    },
+    {
+      "source_node_idx": 2,
+      "source_socket_name": "sum",
+      "target_node_idx": 3,
+      "target_socket_name": "in"
+    }
+  ],
+  "metadata": {
+    "node_count": 4,
+    "connection_count": 3
+  }
+}
