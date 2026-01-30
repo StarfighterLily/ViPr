@@ -211,7 +211,7 @@ class IntegerNode(Node):
         self._update_socket_positions()
         EditableNodeMixin.__init_editable__(self, value)
 
-    def handle_event(self, event, global_state, connections):
+    def handle_event(self, event, global_state, connections, app):
         edit_result = EditableNodeMixin.handle_editable_event(
             self, event, int, 0
         )
@@ -219,7 +219,7 @@ class IntegerNode(Node):
             return True
 
         if not self.editing:
-            return super().handle_event(event, global_state, connections)
+            return super().handle_event(event, global_state, connections, app)
         return False
 
     def compute(self):
@@ -293,7 +293,7 @@ class FloatNode(Node):
         self._update_socket_positions()
         EditableNodeMixin.__init_editable__(self, value)
 
-    def handle_event(self, event, global_state, connections):
+    def handle_event(self, event, global_state, connections, app):
         edit_result = EditableNodeMixin.handle_editable_event(
             self, event, float, 0.0
         )
@@ -301,7 +301,7 @@ class FloatNode(Node):
             return True
 
         if not self.editing:
-            return super().handle_event(event, global_state, connections)
+            return super().handle_event(event, global_state, connections, app)
         return False
 
     def compute(self):
@@ -377,7 +377,7 @@ class StringNode(Node):
         self._update_socket_positions()
         EditableNodeMixin.__init_editable__(self, value)
 
-    def handle_event(self, event, global_state, connections):
+    def handle_event(self, event, global_state, connections, app):
         edit_result = EditableNodeMixin.handle_editable_event(
             self, event, str, ""
         )
@@ -385,7 +385,7 @@ class StringNode(Node):
             return True
 
         if not self.editing:
-            return super().handle_event(event, global_state, connections)
+            return super().handle_event(event, global_state, connections, app)
         return False
 
     def compute(self):
@@ -498,7 +498,7 @@ class ArrayNode(Node):
         self._update_socket_positions()
         EditableNodeMixin.__init_editable__(self, value)
 
-    def handle_event(self, event, global_state, connections):
+    def handle_event(self, event, global_state, connections, app):
         edit_result = EditableNodeMixin.handle_editable_event(
             self, event, list, []
         )
@@ -506,7 +506,7 @@ class ArrayNode(Node):
             return True
 
         if not self.editing:
-            return super().handle_event(event, global_state, connections)
+            return super().handle_event(event, global_state, connections, app)
         return False
 
     def _parse_type_from_string(self, type_string):
@@ -587,7 +587,7 @@ class BoolNode(Node):
         # Flag to signal value change so engine marks node dirty
         self.value_changed = False
 
-    def handle_event(self, event, global_state, connections):
+    def handle_event(self, event, global_state, connections, app):
         if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
             # Toggle only when clicking the button area (not the whole node)
             try:
@@ -602,7 +602,7 @@ class BoolNode(Node):
                     self.value = not self.value
                     self.value_changed = True  # Signal change to execution engine
                     return True
-        return super().handle_event(event, global_state, connections)
+        return super().handle_event(event, global_state, connections, app)
 
     def compute(self):
         self.values["out"] = TypedValue(self.value, BoolType())

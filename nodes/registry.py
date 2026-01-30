@@ -213,11 +213,6 @@ from nodes.input_device_nodes import (
     MouseMovementNode, KeyboardStateNode, MouseStateNode, ScrollWheelNode,
     GamepadInputNode
 )
-from nodes.neural_network_nodes import (
-    PerceptronNode, MLPLayerNode, MLPForwardPassNode,
-    WeightInitializerNode, BiasInitializerNode, ActivationFunctionNode,
-    PerceptronTrainerNode
-)
 from nodes.lisp_nodes import (
     LispInterpreterNode, LispParserNode, LispCarNode, LispCdrNode,
     LispConsNode, LispQuoteNode, LispListBuilderNode, LispLambdaBuilderNode,
@@ -823,14 +818,6 @@ NODE_REGISTRY = {
     "BF Hello World": lambda pos: BrainfuckHelloWorldNode(pos[0], pos[1]),
     "Number to BF": lambda pos: BrainfuckNumberToBFNode(pos[0], pos[1]),
     "String to BF": lambda pos: BrainfuckStringToBFNode(pos[0], pos[1]),
-    # Neural Network Nodes
-    "Perceptron": lambda pos: PerceptronNode(pos[0], pos[1]),
-    "Perceptron Trainer": lambda pos: PerceptronTrainerNode(pos[0], pos[1]),
-    "MLP Layer": lambda pos: MLPLayerNode(pos[0], pos[1]),
-    "MLP Forward": lambda pos: MLPForwardPassNode(pos[0], pos[1]),
-    "Weight Initializer": lambda pos: WeightInitializerNode(pos[0], pos[1]),
-    "Bias Initializer": lambda pos: BiasInitializerNode(pos[0], pos[1]),
-    "Activation Function": lambda pos: ActivationFunctionNode(pos[0], pos[1]),
     # LISP Programming Nodes
     "LISP Interpreter": lambda pos: LispInterpreterNode(pos[0], pos[1]),
     "LISP Parser": lambda pos: LispParserNode(pos[0], pos[1]),
@@ -1626,15 +1613,6 @@ CATEGORIZED_NODE_REGISTRY = {
         "Angular Momentum": NODE_REGISTRY["Angular Momentum"],
         # Advanced Motion
         "Projectile Velocity": NODE_REGISTRY["Projectile Velocity"],
-    },
-    "Neural Networks": {
-        "Perceptron": NODE_REGISTRY["Perceptron"],
-        "Perceptron Trainer": NODE_REGISTRY["Perceptron Trainer"],
-        "MLP Layer": NODE_REGISTRY["MLP Layer"],
-        "MLP Forward": NODE_REGISTRY["MLP Forward"],
-        "Weight Initializer": NODE_REGISTRY["Weight Initializer"],
-        "Bias Initializer": NODE_REGISTRY["Bias Initializer"],
-        "Activation Function": NODE_REGISTRY["Activation Function"],
     },
     "Database": {
         "SQLite Connect": NODE_REGISTRY["SQLite Connect"],

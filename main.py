@@ -76,6 +76,11 @@ class ViPrApplication:
         self.selection_start_pos = None
         self.selection_rect = None
         
+        # Group dragging state
+        self.group_dragging = False
+        self.group_drag_nodes = []
+        self.group_drag_offsets = []
+        
         # Canvas zoom and pan state
         self.zoom_level = 1.0
         self.pan_offset = [0, 0]  # [x_offset, y_offset]
@@ -116,6 +121,20 @@ class ViPrApplication:
         screen_x = x * self.zoom_level - self.pan_offset[0]
         screen_y = y * self.zoom_level - self.pan_offset[1]
         return (screen_x, screen_y)
+    
+    
+    def _convert_event_coords(self, event):
+        """Create a modified event with world coordinates instead of screen coordinates"""
+        # For MOUSEBUTTONDOWN, MOUSEBUTTONUP, MOUSEMOTION events, convert pos to world coords
+        if hasattr(event, 'pos'):
+            class ModifiedEvent:
+                def __init__(self, original, new_pos):
+                    for attr in ['type', 'button', 'key']:
+                        if hasattr(original, attr):
+                            setattr(self, attr, getattr(original, attr))
+                    self.pos = new_pos
+            return ModifiedEvent(event, self.screen_to_world(event.pos))
+        return event
     
     
     def _convert_event_coords(self, event):
@@ -873,6 +892,133 @@ class ViPrApplication:
             self.save_status_timer = 120
             return False
     
+    def handle_delete_node(self, mouse_pos):
+        """Handle deletion of nodes at the given mouse position or selected nodes
+        
+        Args:
+            mouse_pos: Mouse position in world coordinates
+            
+        Returns:
+            True if a node was deleted, False otherwise
+        """
+        # If nodes are selected, delete all selected nodes
+        selected_nodes = [n for n in self.nodes if getattr(n, 'selected', False)]
+        if selected_nodes:
+            for node_to_delete in selected_nodes:
+                # Remove connections associated with this node
+                self.connections[:] = [
+                    c for c in self.connections
+                    if c['source_node'] != node_to_delete and c['target_node'] != node_to_delete
+                ]
+
+                # Unlink from any nodes that were targeting it
+                for n in self.nodes:
+                    if n == node_to_delete:
+                        continue
+                    for s in n.input_sockets:
+                        if s.get('connection') and s['connection']['source_node'] == node_to_delete:
+                            s['connection'] = None
+
+                if node_to_delete in self.nodes:
+                    self.nodes.remove(node_to_delete)
+
+            # Invalidate execution order since graph structure changed
+            self.execution_engine.invalidate_execution_order()
+            return True
+
+        # Fallback: delete node under mouse position
+        node_to_delete = None
+        for node in self.nodes:
+            if node.rect.collidepoint(mouse_pos):
+                node_to_delete = node
+                break
+
+        if node_to_delete:
+            # Remove connections associated with this node
+            self.connections[:] = [
+                c for c in self.connections
+                if c['source_node'] != node_to_delete and c['target_node'] != node_to_delete
+            ]
+
+            # Unlink from any nodes that were targeting it
+            for n in self.nodes:
+                if n == node_to_delete:
+                    continue
+                for s in n.input_sockets:
+                    if s.get('connection') and s['connection']['source_node'] == node_to_delete:
+                        s['connection'] = None
+
+            self.nodes.remove(node_to_delete)
+
+            # Invalidate execution order since graph structure changed
+            self.execution_engine.invalidate_execution_order()
+
+            return True
+        return False
+    
+    def duplicate_selected_nodes(self):
+        """Duplicate all selected nodes and their internal connections"""
+        selected_nodes = [n for n in self.nodes if getattr(n, 'selected', False)]
+        if not selected_nodes:
+            return
+
+        # Create a mapping from old nodes to new nodes
+        node_map = {}
+        new_nodes = []
+
+        # Calculate offset for duplicated nodes (shift them down and right)
+        offset_x = 50
+        offset_y = 50
+
+        for old_node in selected_nodes:
+            # Serialize the node
+            serialized = self.serializer._serialize_node(old_node)
+            # Modify position
+            serialized['x'] += offset_x
+            serialized['y'] += offset_y
+            # Deserialize to create new node
+            new_node = self.serializer._deserialize_node(serialized)
+            node_map[old_node] = new_node
+            new_nodes.append(new_node)
+
+        # Add new nodes to the node list
+        self.nodes.extend(new_nodes)
+
+        # Copy connections between selected nodes
+        for conn in self.connections:
+            source_node = conn['source_node']
+            target_node = conn['target_node']
+            if source_node in selected_nodes and target_node in selected_nodes:
+                # Both nodes are selected, create connection between copies
+                new_source = node_map[source_node]
+                new_target = node_map[target_node]
+                
+                # Find corresponding sockets in new nodes
+                source_socket_idx = source_node.output_sockets.index(conn['source_socket'])
+                target_socket_idx = target_node.input_sockets.index(conn['target_socket'])
+                
+                new_source_socket = new_source.output_sockets[source_socket_idx]
+                new_target_socket = new_target.input_sockets[target_socket_idx]
+                
+                new_conn = {
+                    'source_node': new_source,
+                    'source_socket': new_source_socket,
+                    'target_node': new_target,
+                    'target_socket': new_target_socket
+                }
+                self.connections.append(new_conn)
+                # Update socket connections
+                new_target_socket['connection'] = new_conn
+
+        # Select the new nodes
+        for node in self.nodes:
+            node.selected = False
+        for new_node in new_nodes:
+            new_node.selected = True
+
+        # Invalidate execution order since new nodes were added
+        self.execution_engine.invalidate_execution_order()
+    
     def process_events(self):
         """Process all pygame events"""
         mouse_pos = pygame.mouse.get_pos()
@@ -955,7 +1101,7 @@ class ViPrApplication:
             if editing_node:
                 # Let the editing node handle the event
                 editing_node.handle_event(
-                    event, self.global_connection_state, self.connections
+                    event, self.global_connection_state, self.connections, self
                 )
 
                 # If the editing node's value changed, mark it dirty so changes
@@ -1004,6 +1150,11 @@ class ViPrApplication:
                     
                     if filename:  # User selected a file
                         self.load_graph(filename)
+                    continue
+
+                # DUPLICATE SELECTED NODES with Ctrl+D
+                if event.key == pygame.K_d and pygame.key.get_mods() & pygame.KMOD_CTRL:
+                    self.duplicate_selected_nodes()
                     continue
 
             # If a context menu is open, let it handle the event first
@@ -1151,10 +1302,16 @@ class ViPrApplication:
                                 pos=(popup_x, popup_y)
                             )
                         else:
-                            # Clear others and select this node
-                            for n in self.nodes:
-                                n.selected = False
-                            hit_node.selected = True
+                            # Check if hit_node is already selected and there are multiple selected
+                            selected_count = sum(1 for n in self.nodes if getattr(n, 'selected', False))
+                            if hit_node.selected and selected_count > 1:
+                                # Don't change selection, allow group dragging
+                                pass
+                            else:
+                                # Clear others and select this node
+                                for n in self.nodes:
+                                    n.selected = False
+                                hit_node.selected = True
                     else:
                         # Clicked empty space -> clear selection unless ctrl held
                         if not (mods & pygame.KMOD_CTRL):
@@ -1168,7 +1325,7 @@ class ViPrApplication:
                     prev_connections = len(self.connections)
                     # Convert event coords to world space for node handling
                     world_event = self._convert_event_coords(event)
-                    if node.handle_event(world_event, self.global_connection_state, self.connections):
+                    if node.handle_event(world_event, self.global_connection_state, self.connections, self):
                         # If a connection was removed, mark dirty
                         if len(self.connections) < prev_connections:
                             self.execution_engine.mark_dirty(node, self.nodes, self.connections)
@@ -1230,7 +1387,7 @@ class ViPrApplication:
                 prev_connections = len(self.connections)
                 # Convert event coords to world space for node handling
                 world_event = self._convert_event_coords(event)
-                if node.handle_event(world_event, self.global_connection_state, self.connections):
+                if node.handle_event(world_event, self.global_connection_state, self.connections, self):
                     # Check if a connection was removed (right-click disconnect)
                     if len(self.connections) < prev_connections:
                         # Mark the node as dirty since its input changed
@@ -1245,6 +1402,22 @@ class ViPrApplication:
                         node.value_changed = False  # Reset flag
                     
                     break
+
+            # Handle group dragging
+            if self.group_dragging and event.type == pygame.MOUSEMOTION:
+                for i, node in enumerate(self.group_drag_nodes):
+                    offset_x, offset_y = self.group_drag_offsets[i]
+                    node.rect.x = world_mouse_pos[0] + offset_x
+                    node.rect.y = world_mouse_pos[1] + offset_y
+                    node._update_socket_positions()
+                continue
+
+            # Handle group drag end
+            if self.group_dragging and event.type == pygame.MOUSEBUTTONUP and event.button == 1:
+                self.group_dragging = False
+                self.group_drag_nodes = []
+                self.group_drag_offsets = []
+                continue
     
     def update(self):
         """Update node computations using the execution engine"""
@@ -1539,7 +1712,7 @@ class ViPrApplication:
             self.context_menu.draw(self.screen, self.small_font)
         
         # Draw zoom and pan help text at the bottom
-        zoom_text = f"FPS: {self.current_fps:.1f} | Zoom: {self.zoom_level:.1f}x | Scroll: Zoom | Middle Mouse: Pan"
+        zoom_text = f"FPS: {self.current_fps:.1f} | Zoom: {self.zoom_level:.1f}x | Scroll: Zoom | Middle Mouse: Pan | Ctrl+D: Duplicate | Right-click drag: Select"
         help_surf = self.small_font.render(zoom_text, True, (180, 180, 180))
         help_rect = help_surf.get_rect(bottomleft=(10, SCREEN_HEIGHT - 5))
         self.screen.blit(help_surf, help_rect)

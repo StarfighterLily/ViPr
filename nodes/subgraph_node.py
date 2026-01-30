@@ -323,13 +323,14 @@ class SubGraphNode(Node):
                 # Store the value on this SubGraphNode
                 self.values[output_socket['name']] = output_value
     
-    def handle_event(self, event, global_state, connections):
+    def handle_event(self, event, global_state, connections, app):
         """Handle events for SubGraphNode, including graph selection dropdown
         
         Args:
             event: Pygame event
             global_state: Global connection state
             connections: List of all connections
+            app: The main application instance
             
         Returns:
             True if event was handled, False otherwise
@@ -368,7 +369,7 @@ class SubGraphNode(Node):
                     return True
         
         # Fall back to parent class event handling
-        return super().handle_event(event, global_state, connections)
+        return super().handle_event(event, global_state, connections, app)
     
     def _create_load_graph_action(self, graph_name):
         """Create a callable action to load a specific graph

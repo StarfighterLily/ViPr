@@ -334,7 +334,7 @@ class Node:
             self.rect.right - 10, self.rect.bottom - 10
         )
 
-    def handle_event(self, event, global_state, connections):
+    def handle_event(self, event, global_state, connections, app):
         # Handle title editing events first
         if self.handle_title_edit(event):
             return True
@@ -392,9 +392,22 @@ class Node:
 
                 # Start dragging the node
                 if self.rect.collidepoint(event.pos):
-                    self.is_dragging = True
-                    self.drag_offset_x = self.rect.x - event.pos[0]
-                    self.drag_offset_y = self.rect.y - event.pos[1]
+                    # Check if this node is selected and there are multiple selected nodes
+                    selected_nodes = [n for n in app.nodes if getattr(n, 'selected', False)]
+                    if self.selected and len(selected_nodes) > 1:
+                        # Start group dragging
+                        app.group_dragging = True
+                        app.group_drag_nodes = selected_nodes
+                        app.group_drag_offsets = []
+                        for node in selected_nodes:
+                            offset_x = node.rect.x - event.pos[0]
+                            offset_y = node.rect.y - event.pos[1]
+                            app.group_drag_offsets.append((offset_x, offset_y))
+                    else:
+                        # Individual dragging
+                        self.is_dragging = True
+                        self.drag_offset_x = self.rect.x - event.pos[0]
+                        self.drag_offset_y = self.rect.y - event.pos[1]
                     return True
 
             elif event.button == 3:  # Right-click
